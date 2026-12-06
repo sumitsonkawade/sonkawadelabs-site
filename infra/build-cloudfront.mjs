@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import comparisons from '../comparisons/index.js';
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const tracked = execFileSync('git', ['ls-files', '-z'], {cwd: root, encoding: 'utf8'}).split('\0');
-export const files = tracked.filter(p => /^(?:index\.html|robots\.txt|sitemap\.xml|googlef05130026d779268\.html|phone-munshi\/(?:index\.html|data-deletion\/index\.html)|assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo\.svg|google-play-badge\.svg|app-icon\.png|business-assistant\.webp)))$/.test(p));
+export const files = tracked.filter(p => /^(?:index\.html|robots\.txt|favicon\.ico|sitemap\.xml|googlef05130026d779268\.html|phone-munshi\/(?:index\.html|data-deletion\/index\.html)|assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo(?:-v2)?\.svg|(?:favicon-(?:48x48|96x96)|apple-touch-icon|logo)-v2\.png|google-play-badge\.svg|app-icon\.png|business-assistant\.webp)))$/.test(p));
 const redirects = JSON.parse(readFileSync(join(root, 'serve.json'))).redirects;
 
 export function edgeCode(phone) {
