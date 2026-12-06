@@ -110,7 +110,7 @@ function render(path) {
         esc(cap(ownerFit[item.group])) + '.',
         esc(cap(item.chooseWhen)) + '.')}
       ${row('On a call',
-        'Answers from your business details. For a caller matched by phone number, it can read the Zoho fields you allow.',
+        'Answers from your business details. For a caller matched by phone number, it can read the Zoho fields you allow. You can follow a live transcript in the app and tap Take the call to join the caller mid-conversation.',
         esc(item.focus))}
       ${row('Call languages',
         'English, Hindi, Marathi, Bengali, Gujarati, Tamil, Telugu and Kannada. You choose the greeting language and which languages Munshi may reply in.',
