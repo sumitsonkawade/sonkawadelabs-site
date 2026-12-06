@@ -207,43 +207,43 @@ data deletion https://sonkawadelabs.in/stocksaathi/data-deletion/
 
 ---
 
-## 6. Phone Munshi — AI receptionist for tradesmen
+## 6. Phone Munshi — AI receptionist for business owners
 
 **Q: What is Phone Munshi?**
-Phone Munshi is a receptionist for plumbers, electricians, mechanics, carpenters and other tradesmen.
-When a tradesman cannot answer a call, it is forwarded to the AI agent, which answers, works out what
-job the caller needs, proposes a time and a price, and passes the job to the tradesman to confirm.
+Phone Munshi is a receptionist for plumbers, electricians, mechanics, carpenters and other business owners.
+When a business owner cannot answer a call, it is forwarded to the AI agent, which answers, works out what
+job the caller needs, proposes a time and a price, and passes the job to the business owner to confirm.
 
 **Q: What happens on the call?**
-The agent picks up, says it is answering on the tradesman's behalf, talks to the caller in Marathi,
+The agent picks up, says it is answering on the business owner's behalf, talks to the caller in Marathi,
 Hindi or English, works out the job, and suggests a time and a price. It can follow up on WhatsApp.
-The tradesman then confirms or declines with a single tap, the customer is told, and the booking is
+The business owner then confirms or declines with a single tap, the customer is told, and the booking is
 saved.
 
 **Q: Is the job booked automatically?**
-No. No job is booked until the tradesman confirms it. A time or price the agent mentions is an
-indication based on the tradesman's own configured rates — it is not a binding quotation or an
+No. No job is booked until the business owner confirms it. A time or price the agent mentions is an
+indication based on the business owner's own configured rates — it is not a binding quotation or an
 accepted contract.
 
 **Q: Which calls get forwarded?**
-Only the ones the tradesman does not answer. Calls he picks up himself are never forwarded and are
+Only the ones the business owner does not answer. Calls the business owner answers are never forwarded and are
 not processed by us.
 
 **Q: Are calls recorded?**
 Yes. Calls answered by the AI agent are recorded and transcribed, so the job details can be worked
-out, shown to the tradesman, and checked if there is later a dispute about what was agreed. The
+out, shown to the business owner, and checked if there is later a dispute about what was agreed. The
 caller is informed at the start of the call and may end the call if they do not consent.
 
 **Q: Who pays for call forwarding?**
-The tradesman's telecom operator may charge for forwarded calls. Those charges are between the
-tradesman and the operator, and are not collected by Sonkawade Labs.
+The business owner's telecom operator may charge for forwarded calls. Those charges are between the
+business owner and the operator, and are not collected by Sonkawade Labs.
 
 **Q: What does Phone Munshi cost?**
 Pricing has not been announced yet. It is not available for purchase and nothing is charged for it.
 
 **Q: Is Phone Munshi a marketplace that finds me customers?**
 No. It is not a marketplace, it does not introduce customers, and it does not perform any trade work.
-It answers calls from people who were already calling the tradesman.
+It answers calls from people who were already calling the business owner.
 
 Links: product page https://sonkawadelabs.in/products/phone-munshi/ · privacy
 https://sonkawadelabs.in/phone-munshi/privacy/ · terms https://sonkawadelabs.in/phone-munshi/terms/ ·

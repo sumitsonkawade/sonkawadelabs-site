@@ -24,7 +24,7 @@ test('domains publish only the introduction, Phone Munshi plans and related link
     assert.match(phone.body, /Zoho/);
     assert.match(phone.body, /₹1,119<span>\/month/);
     assert.match(phone.body, /₹2,099<span>\/month/);
-    assert.match(phone.body, /₹4,199<span>\/month/);
+    assert.doesNotMatch(phone.body, /₹4,199<span>\/month/);
     assert.match(phone.body, /₹419<span>\/month each/);
     assert.match(phone.body, /₹350<span>\/100 minutes/);
     assert.doesNotMatch(phone.body, /₹1,299|₹1,499|₹1,599|₹1,799/);

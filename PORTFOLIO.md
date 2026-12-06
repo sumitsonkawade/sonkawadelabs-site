@@ -83,7 +83,7 @@ desktop app packaged for the Microsoft Store.
 
 ---
 
-### Phone Munshi — an AI receptionist for tradesmen
+### Phone Munshi — an AI receptionist for business owners
 **Built · pilot pending**
 
 A plumber misses a call because his hands are inside a wall. Within seconds Phone Munshi
@@ -91,17 +91,17 @@ WhatsApps the caller, works out what job they need, proposes a time and a price,
 sends the plumber a one-tap confirm. On confirm, the customer gets a UPI payment
 request and the job is filed.
 
-- Detects the missed call on the tradesman's own Android phone
+- Detects the missed call on the business owner's own Android phone
 - Decides who to answer and who to ignore — VIP list, blocklist, working hours
 - Chats with the customer in Marathi, Hindi, Hinglish or English and books the job
 - **Voice intake too** — the customer can just talk
-- Money goes straight to the tradesman's own UPI ID; Sonkawade Labs never holds it.
+- Money goes straight to the business owner's own UPI ID; Sonkawade Labs never holds it.
   Payment screenshots are verified automatically and an invoice PDF is issued
 - One number tells the whole story: *"Phone Munshi answered 34 calls this month =
   ₹47,000 of work booked."*
 
 *Tech:* Python, FastAPI, Supabase, Kotlin + Jetpack Compose Android app, WhatsApp Cloud
-API with per-tradesman onboarding, Sarvam AI voice, encrypted token storage, DPDP
+API with onboarding for business owners, Sarvam AI voice, encrypted token storage, DPDP
 consent and deletion flows. 131 backend tests, 10 Android tests, CI on every push.
 Code complete through pilot hardening; not yet run with live customers.
 

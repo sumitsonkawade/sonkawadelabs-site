@@ -1,0 +1,1438 @@
+[
+  {
+    "group": "Business receptionists",
+    "name": "VaaniAI",
+    "focus": "Role-based calling for reception, collections and sales. Its receptionist books appointments and routes callers.",
+    "source": "https://vaaniai.io/",
+    "billing": {
+      "note": "Starter and Pro cover standard Indian calls per agent. WhatsApp, international calling and additional number rental use a separate wallet. Online payment adds 18% GST. Check your account for a monthly minimum per active agent.",
+      "url": "https://vaaniai.io/help/plans-explained"
+    },
+    "chooseWhen": "book appointments and route calls to different team members",
+    "priceExample": {
+      "total": "₹3,200 before GST at the metered rate",
+      "basis": "1,000 answered minutes at ₹3.20. If the ₹6,000 monthly minimum applies to your agent, budget at least ₹6,000 before GST.",
+      "upper": "Pro lists ₹24,999/month per agent plus GST, with three simultaneous calls.",
+      "url": "https://vaaniai.io/help/plans-explained"
+    },
+    "minuteRate": {
+      "rate": "₹3.20/min",
+      "detail": "Metered answered calls before GST. A monthly minimum may apply.",
+      "url": "https://vaaniai.io/help/plans-explained"
+    }
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Vaani",
+    "focus": "Inbound support and outbound reminders in Hindi and English, with sample calls for bookings and order updates.",
+    "source": "https://getvaani.ai/",
+    "billing": {
+      "note": "With your own carrier, the carrier bills for calls and Vaani bills for agent minutes. Its published prices also attract GST.",
+      "url": "https://getvaani.ai/pricing"
+    },
+    "chooseWhen": "handle support calls and send reminders in Hindi and English",
+    "callLanguages": "Hindi and English."
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Vora",
+    "focus": "A role-based phone employee with an Indian number and an end-of-day report.",
+    "source": "https://hellovora.ai/",
+    "billing": {
+      "note": "Phone number rental and 18% GST are extra. Calls use 60-second blocks. The ₹2.50/min headline requires a volume commitment, while Starter lists ₹4/min.",
+      "url": "https://hellovora.ai/pricing"
+    },
+    "chooseWhen": "assign an Indian number to a phone agent and receive a daily report",
+    "priceExample": {
+      "total": "₹4,720 including GST, plus number rental",
+      "basis": "Starter usage is ₹4 × 1,000 plus 18% GST. Number rental is additional.",
+      "url": "https://hellovora.ai/pricing"
+    },
+    "minuteRate": {
+      "rate": "₹4/min",
+      "detail": "Starter, before 18% GST and number rental.",
+      "url": "https://hellovora.ai/pricing"
+    }
+  },
+  {
+    "group": "Business receptionists",
+    "name": "ClinicLoop",
+    "focus": "A clinic receptionist for patient calls and appointment enquiries.",
+    "source": "https://clinicloop.in/ai-receptionist-for-clinics-india",
+    "billing": {
+      "note": "Budget for the initial build, a three-month minimum retainer and pay-as-you-go receptionist minutes after setup. Half of the setup fee is due before work starts.",
+      "url": "https://clinicloop.in/pricing"
+    },
+    "chooseWhen": "manage appointment enquiries at a clinic"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "insor.ai",
+    "focus": "Reception and calling workflows for clinics and hospitals.",
+    "source": "https://www.insor.ai/",
+    "billing": {
+      "note": "Standard includes 375 call minutes. At ₹8 per extra minute, exceeding the allowance by 100 minutes adds ₹800.",
+      "url": "https://www.insor.ai/guide/how-to-choose-an-ai-receptionist-for-clinics-india"
+    },
+    "chooseWhen": "coordinate reception and patient follow-up across a clinic or hospital",
+    "priceExample": {
+      "total": "₹7,999 before any applicable tax",
+      "basis": "Standard costs ₹2,999 for 375 minutes, plus 625 extra minutes at ₹8.",
+      "url": "https://www.insor.ai/guide/how-to-choose-an-ai-receptionist-for-clinics-india"
+    },
+    "minuteRate": {
+      "rate": "₹8/min",
+      "detail": "Additional minutes after the Standard plan allowance. Effective cost at 1,000 minutes: about ₹8/min before any applicable tax.",
+      "url": "https://www.insor.ai/guide/how-to-choose-an-ai-receptionist-for-clinics-india"
+    }
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Naadham",
+    "focus": "An AI receptionist offered alongside Naadham’s systems integration services.",
+    "source": "https://naadham.ai/about",
+    "billing": {
+      "note": "Its Growth plan includes 1,000 minutes. Additional minutes on that plan are ₹11 each, so 100 extra minutes add ₹1,100.",
+      "url": "https://naadham.ai/support/ai-receptionist-cost-india"
+    },
+    "chooseWhen": "combine a receptionist with systems integration services",
+    "priceExample": {
+      "total": "₹19,999 on Growth",
+      "basis": "Growth includes 1,000 minutes. Confirm GST and any first-month setup charge.",
+      "url": "https://naadham.ai/support/ai-receptionist-cost-india"
+    },
+    "minuteRate": {
+      "rate": "₹11/min overage",
+      "detail": "Growth averages ₹20/min when all 1,000 included minutes are used. Extra minutes cost ₹11 each.",
+      "url": "https://naadham.ai/support/ai-receptionist-cost-india"
+    }
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Frontel",
+    "focus": "A front desk for Indian clinics that need help answering patients.",
+    "source": "https://www.frontel.ai/",
+    "chooseWhen": "answer patient calls at an Indian clinic"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "CallAnswerDesk",
+    "focus": "A small-business answering service with appointment and transfer workflows.",
+    "source": "https://callanswerdesk.com/",
+    "billing": {
+      "note": "On India Starter, ₹2,999/month includes 700 phone minutes. The next 100 minutes add ₹350 before tax. The Free plan includes 20 phone minutes after the trial, then charges ₹4/min.",
+      "url": "https://callanswerdesk.com/docs/billing"
+    },
+    "chooseWhen": "schedule appointments and transfer calls to staff",
+    "priceExample": {
+      "total": "₹4,049 before tax",
+      "basis": "Starter at ₹2,999 plus 300 extra minutes at ₹3.50.",
+      "upper": "Scale lists ₹24,999/month before tax with 7,000 minutes.",
+      "url": "https://callanswerdesk.com/docs/billing"
+    },
+    "minuteRate": {
+      "rate": "₹3.50/min overage",
+      "detail": "India Starter. At 1,000 minutes the subscription and overage average ₹4.05/min before tax.",
+      "url": "https://callanswerdesk.com/docs/billing"
+    }
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Pluxo",
+    "focus": "An answering service designed for doctors and clinic reception.",
+    "source": "https://www.pluxo.ai/ai-answering-service-for-doctors",
+    "billing": {
+      "note": "Additional call minutes can be bought in advance and do not expire. Prices exclude 18% GST.",
+      "url": "https://www.pluxo.ai/refund-policy"
+    },
+    "chooseWhen": "give patients an answering service designed for a doctor’s practice"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Docna",
+    "focus": "A receptionist for clinics evaluating how to handle patient calls.",
+    "source": "https://docna.ai/ai-receptionist",
+    "chooseWhen": "handle patient calls within a clinic management workflow"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "MyBizCare",
+    "focus": "A receptionist marketed to Indian small businesses.",
+    "source": "https://www.mybizcare.com/",
+    "chooseWhen": "take restaurant reservations or salon bookings by phone"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "CellAssist",
+    "focus": "A business voice assistant with India-specific pricing.",
+    "source": "https://www.cellassist.ai/",
+    "billing": {
+      "note": "The listed price is before GST. It includes a dedicated number that receives calls forwarded from your existing number.",
+      "url": "https://www.cellassist.ai/pricing"
+    },
+    "chooseWhen": "forward calls to a dedicated business assistant number"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Nutaan",
+    "focus": "A Hindi-speaking receptionist for clinic and business enquiries.",
+    "source": "https://nutaan.com/ai-receptionist-india",
+    "chooseWhen": "answer clinic enquiries in Hindi",
+    "callLanguages": "Hindi is documented for receptionist calls."
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Vaakyo",
+    "focus": "Telephone front-desk and appointment workflows.",
+    "source": "https://www.vaakyo.com/use-cases/front-desk",
+    "billing": {
+      "note": "Monthly plans include an allowance and charge for extra minutes. Purchased credits are subject to the refund policy.",
+      "url": "https://www.vaakyo.com/pricing"
+    },
+    "chooseWhen": "manage front-desk calls and appointments together"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "ChatnCall.ai",
+    "focus": "An AI receptionist with a dedicated India offering.",
+    "source": "https://chatncall.ai/in",
+    "billing": {
+      "note": "The listed India prices exclude 18% GST. Beyond the plan allowance, voice is billed by the minute and WhatsApp and web chat by the conversation.",
+      "url": "https://chatncall.ai/in/pricing"
+    },
+    "chooseWhen": "handle voice, WhatsApp and web chat under one plan"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "FrontivaAI",
+    "focus": "A multilingual receptionist for round-the-clock enquiry handling.",
+    "source": "https://frontivaai.in/",
+    "billing": {
+      "note": "Professional includes 1,000 minutes for ₹7,000/month. Each extra minute costs ₹7, and GST is added to the invoice.",
+      "url": "https://frontivaai.in/terms/"
+    },
+    "chooseWhen": "cover a multilingual front desk around the clock",
+    "priceExample": {
+      "total": "₹7,000 before GST",
+      "basis": "Professional includes 1,000 minutes. Further usage costs ₹7/min.",
+      "url": "https://frontivaai.in/terms/"
+    },
+    "minuteRate": {
+      "rate": "₹7/min",
+      "detail": "Professional averages ₹7/min at full use of its 1,000 minutes. Extra minutes are also ₹7 before GST.",
+      "url": "https://frontivaai.in/terms/"
+    }
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Decibyl",
+    "focus": "A Mumbai receptionist offering Hindi and Marathi call handling.",
+    "source": "https://www.decibyl.ai/ai-receptionist/mumbai",
+    "billing": {
+      "note": "Decibyl adds 18% GST to plans, top-ups and overage. Include all three when estimating the invoice.",
+      "url": "https://docs.decibyl.ai/account/billing"
+    },
+    "chooseWhen": "answer Mumbai customers in Hindi and Marathi",
+    "callLanguages": "Its Mumbai offering lists Hindi and Marathi."
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Autobot",
+    "focus": "An AI receptionist for business calls in Hindi and other Indian languages.",
+    "source": "https://getautobot.app/blog/ai-call-assistant",
+    "chooseWhen": "answer business calls in Hindi and other Indian languages",
+    "callLanguages": "Hindi and other Indian languages."
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Dvaarik",
+    "focus": "A business receptionist that buyers can configure with speech and calling providers.",
+    "source": "https://www.dvaarik.com/research/ai-receptionist-india-platform-index",
+    "billing": {
+      "note": "Dvaarik rounds its platform call fee up to whole minutes. Its Plivo example uses separate 30-second carrier blocks. Platform call usage is billable during the trial.",
+      "url": "https://www.dvaarik.com/pricing"
+    },
+    "chooseWhen": "choose the speech and telephony providers behind your receptionist"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Outpero",
+    "focus": "An AI sales development representative for outbound prospecting in India.",
+    "source": "https://outpero.com/ai-sdr",
+    "billing": {
+      "note": "Additional simultaneous-call channels cost ₹649 per month each. Listed prices exclude GST.",
+      "url": "https://outpero.com/pricing"
+    },
+    "chooseWhen": "run outbound prospecting campaigns",
+    "minuteRate": {
+      "rate": "₹5/min standard or ₹6.80/min premium",
+      "detail": "Per connected minute on the voice-tier rate card, excluding GST.",
+      "url": "https://outpero.com/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "CallMitra AI",
+    "focus": "AI telecalling for businesses that need to reach customers in regional languages.",
+    "source": "https://callmitra.ai/",
+    "billing": {
+      "note": "After included talk time runs out, additional answered minutes are charged from the prepaid wallet at the plan’s overage rate, plus 18% GST.",
+      "url": "https://callmitra.ai/pricing"
+    },
+    "chooseWhen": "reach customers by phone in regional languages"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Blutec Echo",
+    "focus": "Sales and support calling with an AI dialer and Indian-language conversations.",
+    "source": "https://echo.blutec.ai/ai-telecaller",
+    "billing": {
+      "note": "Each channel and each phone number is listed at ₹1,000/month. Budget for both alongside usage, especially if several calls must run at once.",
+      "url": "https://echo.blutec.ai/pricing"
+    },
+    "chooseWhen": "give sales and support teams an AI dialer",
+    "minuteRate": {
+      "rate": "₹7/min below 10,000 minutes",
+      "detail": "₹5/min from 10,000 minutes. Channel and number fees are additional.",
+      "url": "https://echo.blutec.ai/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "TaskVox",
+    "focus": "AI calling paired with a lead CRM for managing responses and follow-up.",
+    "source": "https://taskvox.in/",
+    "billing": {
+      "note": "The ₹2/min basic rate requires a single recharge of at least ₹10,001 before GST. On a ₹1,000 recharge, basic voice costs ₹4/min and premium voice costs ₹6/min before GST. Telecom is included and credits carry forward.",
+      "url": "https://taskvox.in/pricing"
+    },
+    "chooseWhen": "track calling campaigns and follow-up in a lead CRM",
+    "minuteRate": {
+      "rate": "₹4/min basic or ₹6/min premium",
+      "detail": "On a ₹1,000 recharge, before GST. A single recharge of at least ₹10,001 unlocks the ₹2 basic rate.",
+      "url": "https://taskvox.in/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Sahay",
+    "focus": "An AI sales team for businesses organising lead follow-up.",
+    "source": "https://www.sahay.io/",
+    "billing": {
+      "note": "The monthly minimum is ₹2,500 for 1,000 minutes. Each phone number adds ₹500/month, taking the minimum with one number to ₹3,000.",
+      "url": "https://www.sahay.io/"
+    },
+    "chooseWhen": "organise sales outreach and lead follow-up",
+    "priceExample": {
+      "total": "₹3,000 before any applicable tax",
+      "basis": "The published minimum of ₹2,500 covers 1,000 minutes. One phone number adds ₹500.",
+      "url": "https://www.sahay.io/"
+    },
+    "minuteRate": {
+      "rate": "₹2.50/min",
+      "detail": "At the 1,000-minute minimum. With one ₹500 number the example averages ₹3/min before any applicable tax.",
+      "url": "https://www.sahay.io/"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Sonex Labs",
+    "focus": "A Hindi telecaller with CRM-oriented sales workflows.",
+    "source": "https://www.sonexlabs.com/voice-agents/ai-telecaller",
+    "billing": {
+      "note": "Monthly credit expires at the end of the billing cycle. Further calls use the plan’s per-minute rate, which includes telephony.",
+      "url": "https://www.sonexlabs.com/pricing"
+    },
+    "chooseWhen": "run Hindi sales calls with CRM workflows",
+    "minuteRate": {
+      "rate": "US$0.055/min",
+      "detail": "About ₹5.23/min using the provider’s October 2026 exchange-rate example. The rupee equivalent varies.",
+      "url": "https://www.sonexlabs.com/voice-agents/pricing-india"
+    },
+    "callLanguages": "Hindi is documented for sales calls."
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "telecaller.ai",
+    "focus": "AI telecallers for Indian businesses replacing repetitive calling work.",
+    "source": "https://www.telecaller.ai/",
+    "billing": {
+      "note": "Starter lists ₹19,999/month with a three-month minimum and ₹15,000 setup. That commits ₹74,997 before overage or tax. Minutes beyond the included 1,500 per month cost ₹12 each. Zoho CRM integration starts on Growth.",
+      "url": "https://www.telecaller.ai/pricing"
+    },
+    "chooseWhen": "automate repetitive telecalling across a sales team",
+    "priceExample": {
+      "total": "₹19,999/month before tax",
+      "basis": "Starter includes 1,500 minutes. Add ₹15,000 setup in month one. Three-month minimum.",
+      "upper": "Pro lists ₹74,999/month plus ₹25,000 setup.",
+      "url": "https://www.telecaller.ai/pricing"
+    },
+    "minuteRate": {
+      "rate": "₹12/min overage",
+      "detail": "Starter. At 1,000 minutes the monthly plan averages ₹20/min before tax and the one-time setup charge.",
+      "url": "https://www.telecaller.ai/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "OakDeal",
+    "focus": "An AI calling agent focused on sales leads.",
+    "source": "https://oakdeal.com/ai-calling-agent",
+    "billing": {
+      "note": "Budget separately for AI calling minutes, extra AI replies and WhatsApp messages alongside the monthly plan.",
+      "url": "https://oakdeal.com/pricing"
+    },
+    "chooseWhen": "work sales leads through calling and WhatsApp"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Telleo",
+    "focus": "Sales conversations in Hindi, English, Hinglish and regional languages.",
+    "source": "https://telleo.ai/pricing/",
+    "billing": {
+      "note": "Connected calls round up to the next minute and listed prices exclude GST. Telleo lists CRM at ₹2,000/month with Pro + CRM and includes it on the Annual plan.",
+      "url": "https://telleo.ai/faq/"
+    },
+    "chooseWhen": "run sales conversations in Hindi, English and Hinglish",
+    "minuteRate": {
+      "rate": "From ₹3.99/min on monthly plans",
+      "detail": "The annual plan lists ₹3.49/min. Compare commitments and GST for your plan.",
+      "url": "https://telleo.ai/pricing/"
+    },
+    "callLanguages": "Hindi, English, Hinglish and regional languages."
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "RANA AI",
+    "focus": "A telecalling product with a trial pack for evaluating campaigns.",
+    "source": "https://ranaai.in/ai-calling-trial",
+    "billing": {
+      "note": "On Starter, adding a dedicated Indian number starts at ₹999/month. Growth and higher include one. Call duration is metered in 30-second blocks.",
+      "url": "https://ranaai.in/pricing"
+    },
+    "chooseWhen": "pilot a telecalling campaign using a trial pack"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Ampli5 Voice",
+    "focus": "Calling software aimed at Indian sales teams.",
+    "source": "https://www.ampli5.in/voice",
+    "billing": {
+      "note": "The managed plan charges per minute beyond its allowance. With the perpetual licence, the customer pays speech and telephone providers directly.",
+      "url": "https://www.ampli5.in/voice"
+    },
+    "chooseWhen": "run managed calling campaigns for an Indian sales team"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Masal AI",
+    "focus": "English and Hindi qualification calls for real-estate leads.",
+    "source": "https://masal.ai/",
+    "chooseWhen": "qualify real-estate buyers in Hindi and English",
+    "callLanguages": "English and Hindi for real-estate qualification calls."
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Skalix",
+    "focus": "A Bengaluru calling platform with education and admissions use cases.",
+    "source": "https://www.skalix.ai/",
+    "chooseWhen": "answer admissions enquiries and qualify prospective students"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "NSSSoft",
+    "focus": "Voice bots and call-centre software for real-estate enquiries.",
+    "source": "https://nsssoft.in/solutions/real-estate",
+    "billing": {
+      "note": "On-premises deployment carries a one-time setup fee. Annual maintenance is optional. Custom CRM work and the choice of dialer or voice-bot modules affect the quote.",
+      "url": "https://nsssoft.in/pricing"
+    },
+    "chooseWhen": "manage property enquiries in a real-estate call centre"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "CallQuants",
+    "focus": "Voice agents designed for enterprise sales conversations.",
+    "source": "https://callquants.in/landing",
+    "chooseWhen": "run enterprise sales conversations through voice agents"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Callfox",
+    "focus": "Cash-on-delivery confirmation calls for Indian direct-to-consumer brands.",
+    "source": "https://callfox.in/",
+    "billing": {
+      "note": "A 30-second answered confirmation uses one prepaid minute. The ₹6.40 rate requires the ₹15,999 pack. The smaller ₹4,799 pack works out to ₹6.87/min. Unanswered calls are free.",
+      "url": "https://callfox.in/pricing"
+    },
+    "chooseWhen": "confirm cash-on-delivery orders by phone",
+    "minuteRate": {
+      "rate": "₹6.40–₹6.87/min",
+      "detail": "Prepaid pack rate per started minute. The lower rate requires the larger pack.",
+      "url": "https://callfox.in/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Soniqaa",
+    "focus": "Voice agents for confirming cash-on-delivery orders and recovering failed deliveries.",
+    "source": "https://www.soniqaa.com/",
+    "chooseWhen": "confirm orders and follow up after failed deliveries"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "YourLio",
+    "focus": "A Shopify calling agent for checkout follow-up and order confirmation.",
+    "source": "https://yourlio.com/ai-calling",
+    "billing": {
+      "note": "Additional conversations are billed monthly at the plan’s overage rate even with annual billing. Listed prices exclude GST and local taxes.",
+      "url": "https://yourlio.com/pricing"
+    },
+    "chooseWhen": "follow up on Shopify checkouts and confirm orders"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Sprio",
+    "focus": "Voice automation for retailers and Indian financial institutions.",
+    "source": "https://www.sprio.ai/retail",
+    "chooseWhen": "automate retail or financial-services calling workflows"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Trustt",
+    "focus": "Banking and collections voice agents for Indian financial institutions.",
+    "source": "https://www.trustt.com/agents/",
+    "chooseWhen": "handle banking and collections calls"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Zynnex",
+    "focus": "Calling agents for banking, servicing and collections.",
+    "source": "https://zynnex.in/compare/best-ai-voice-agents-banks-nbfcs-india",
+    "chooseWhen": "run bank servicing and collections campaigns"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Voice India",
+    "focus": "Voice operations for financial services, including reminders and collections.",
+    "source": "https://www.voiceindia.ai/resources/faq",
+    "chooseWhen": "manage payment reminders and collections across a financial-services operation"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "DubCall",
+    "focus": "Calling agents designed for banks, insurers and financial services teams.",
+    "source": "https://dubcall.com/",
+    "billing": {
+      "note": "A promise to pay is a billable collections outcome. Ask for the contracted price per promise when estimating spend from expected recoveries.",
+      "url": "https://dubcall.com/pricing"
+    },
+    "chooseWhen": "pay for defined outcomes such as a completed KYC check",
+    "minuteRate": {
+      "rate": "Billed per outcome",
+      "detail": "To compare, divide the quoted price for completed outcomes by the billed minutes in your pilot.",
+      "url": "https://dubcall.com/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Vachak AI",
+    "focus": "Voice agents for universities and education departments.",
+    "source": "https://vachak.ai/vachak-ai",
+    "chooseWhen": "handle calling programmes across a university or education department"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Charcha",
+    "focus": "AI calling for admissions and student enquiries.",
+    "source": "https://charcha.ai/solutions/education",
+    "billing": {
+      "note": "AI and extra user logins beyond the included allowance are optional charges on top of the platform subscription.",
+      "url": "https://charcha.ai/docs/billing"
+    },
+    "chooseWhen": "follow up with prospective students about admissions"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Inforida Bird AI",
+    "focus": "An education-focused calling product documented for school teams.",
+    "source": "https://inforida.com/bird/docs/getting-started",
+    "billing": {
+      "note": "The school calling product lists rates before GST. Compare the tax-inclusive amount for the expected volume of parent calls.",
+      "url": "https://inforida.com/products/bird"
+    },
+    "chooseWhen": "call parents about school enquiries and fee reminders"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Callio",
+    "focus": "Telecalling software for Indian business campaigns.",
+    "source": "https://mycallio.in/",
+    "billing": {
+      "note": "Talk time draws on wallet credits at the plan rate. One credit equals one rupee and credits do not expire. Listed rates exclude GST.",
+      "url": "https://mycallio.in/terms"
+    },
+    "chooseWhen": "run prepaid telecalling campaigns"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Alpever AlpFlow",
+    "focus": "A dealership voice agent for automotive customer calls.",
+    "source": "https://www.alpever.com/",
+    "chooseWhen": "handle customer calls at an automotive dealership"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "Matalu.ai",
+    "focus": "Indian-language telecalling for car, motorcycle and electric vehicle dealers.",
+    "source": "https://matalu.in/ai-calling-for-car-and-bike-dealers",
+    "billing": {
+      "note": "The business number adds ₹499/month and the listed rates exclude GST. Talk time is billed by the second and unanswered calls are free.",
+      "url": "https://matalu.in/pricing"
+    },
+    "chooseWhen": "reach vehicle buyers in Indian languages",
+    "minuteRate": {
+      "rate": "₹4.50/min",
+      "detail": "Standard voices, billed by the second. GST and business number rental are separate.",
+      "url": "https://matalu.in/pricing"
+    }
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "LeapCrew AI",
+    "focus": "Voice callers for sales outreach across a list of prospects.",
+    "source": "https://www.leapcrew.in/channels/voice",
+    "billing": {
+      "note": "Once the billing period begins, subscription charges are generally non-refundable. The policy lists exceptions and explains how upgrade credit works.",
+      "url": "https://www.leapcrew.in/legal/refund"
+    },
+    "chooseWhen": "call a list of prospects for sales outreach"
+  },
+  {
+    "group": "Sales and outbound calling",
+    "name": "WeScaler",
+    "focus": "AI voice calling for Indian direct-to-consumer brands.",
+    "source": "https://www.wescaler.in/d2c/ai-voice-calling/",
+    "billing": {
+      "note": "The listed starting rate applies to connected minutes. GST is extra.",
+      "url": "https://www.wescaler.in/pricing/"
+    },
+    "chooseWhen": "run calling campaigns for a direct-to-consumer brand",
+    "minuteRate": {
+      "rate": "From ₹5/min",
+      "detail": "Per connected minute before GST.",
+      "url": "https://www.wescaler.in/pricing/"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Bolna",
+    "focus": "A builder for inbound and outbound agents with Exotel and SIP carrier integrations.",
+    "source": "https://www.bolna.ai/integrations",
+    "billing": {
+      "note": "A prepaid volume rate lasts until the purchased minutes are used. Subsequent minutes revert to standard pricing. Check the carrier and model configuration when comparing the minute rate.",
+      "url": "https://www.bolna.ai/pricing"
+    },
+    "chooseWhen": "build inbound and outbound agents on Exotel or a SIP carrier",
+    "priceExample": {
+      "total": "From ₹5,520 in agent usage",
+      "basis": "At the illustrated standard rate of ₹5.52/min. Confirm carrier, model, platform fees and tax before budgeting.",
+      "upper": "Enterprise uses a custom quote. Prepaid wallet sizes are not monthly plan prices.",
+      "url": "https://www.bolna.ai/pricing"
+    },
+    "minuteRate": {
+      "rate": "From ₹5.52/min",
+      "detail": "Illustrated standard agent rate. Carrier, model, platform fees and tax can change the total.",
+      "url": "https://www.bolna.ai/pricing"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Mirai Minds Voice Infra",
+    "focus": "A platform for running agents on Indian numbers with its own speech recognition.",
+    "source": "https://voice.miraiminds.co/",
+    "billing": {
+      "note": "On T1, adding Mirai’s telephony costs ₹0.30/min and insights cost ₹0.20/min. T3 includes telephony. Answered calls round up in 10-second blocks, voicemail is billable, and GST is extra.",
+      "url": "https://voice.miraiminds.co/pricing"
+    },
+    "chooseWhen": "build your own calling workflow on an Indian number using Mirai’s speech recognition",
+    "priceExample": {
+      "total": "₹5,000 before GST",
+      "basis": "Pay as you go at ₹5/min including the phone line and call insights.",
+      "upper": "₹1,50,000/month wallet commitment on the volume plan. The ₹1/min base rate on that plan has optional telephony and insights.",
+      "url": "https://voice.miraiminds.co/pricing"
+    },
+    "minuteRate": {
+      "rate": "₹5/min",
+      "detail": "Pay as you go, before GST. Includes telephony and insights. Lower minute rates require a monthly commitment.",
+      "url": "https://voice.miraiminds.co/pricing"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Gnani.ai",
+    "focus": "Enterprise conversational agents for customer service, onboarding and collections.",
+    "source": "https://www.gnani.ai/",
+    "billing": {
+      "note": "Gnani says pricing is supplied by quote. Request the minimum commitment and a line-item estimate for your expected volume before comparing it with a published minute rate.",
+      "url": "https://www.gnani.ai/resources/blogs/how-gnani-ai-is-revolutionizing-cx-with-generative-ai"
+    },
+    "chooseWhen": "automate enterprise onboarding, customer service or collections calls",
+    "priceExample": {
+      "total": "Deployment quote required",
+      "basis": "Ask Gnani for a quote covering 1,000 minutes and one Indian number.",
+      "upper": "Enterprise pricing is negotiated for the deployment.",
+      "url": "https://www.gnani.ai/resources/blogs/how-gnani-ai-is-revolutionizing-cx-with-generative-ai"
+    },
+    "minuteRate": {
+      "rate": "Quoted by deployment",
+      "detail": "Request the all-in calling rate and monthly minimum for your expected volume.",
+      "url": "https://www.gnani.ai/resources/blogs/how-gnani-ai-is-revolutionizing-cx-with-generative-ai"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Kallix AI",
+    "focus": "A self-service voice-agent platform for Indian business calls.",
+    "source": "https://www.kallix.in/",
+    "billing": {
+      "note": "Phone numbers and extra simultaneous calls are billed in advance and renew until cancelled. Indian call minutes include the voice stack and carrier usage. GST is additional.",
+      "url": "https://www.kallix.in/legal/terms"
+    },
+    "chooseWhen": "configure your own agents for Indian business calls",
+    "minuteRate": {
+      "rate": "₹4.80/min",
+      "detail": "Indian calls, billed in 30-second increments. GST, numbers and extra concurrent calls are separate.",
+      "url": "https://www.kallix.in/legal/terms"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Voizematic",
+    "focus": "Metered voice agents with rupee pricing for evaluating call volume.",
+    "source": "https://app.voizematic.ai/pricing",
+    "billing": {
+      "note": "Each connected call rounds up to a started minute. An Indian number adds ₹199/month and 18% GST applies. Higher-volume rates apply only to minutes above each threshold.",
+      "url": "https://app.voizematic.ai/pricing"
+    },
+    "chooseWhen": "pay by usage for a voice agent as call volume changes",
+    "priceExample": {
+      "total": "₹4,954.82 including GST",
+      "basis": "1,000 Standard minutes at ₹4 plus one ₹199 number, then 18% GST.",
+      "upper": "Premium at ₹9/min brings the same example to ₹10,854.82 with one number and GST.",
+      "url": "https://app.voizematic.ai/pricing"
+    },
+    "minuteRate": {
+      "rate": "₹4/min standard",
+      "detail": "Premium is ₹9/min. Indian number rental and 18% GST are extra. Standard with one number at 1,000 minutes averages ₹4.95/min including GST.",
+      "url": "https://app.voizematic.ai/pricing"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "TringTring.ai",
+    "focus": "Voice and chat agents built for Indian small and medium businesses.",
+    "source": "https://tringtring.ai/",
+    "billing": {
+      "note": "The minimum recharge is ₹5,000. Budget for that upfront payment even if your first month uses fewer connected minutes.",
+      "url": "https://tringtring.ai/"
+    },
+    "chooseWhen": "handle both phone calls and chat for a small business"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "BitVoice",
+    "focus": "Calling agents offered across Indian languages.",
+    "source": "https://www.bitvoice.in/ai-agents/",
+    "chooseWhen": "run calling agents across Indian languages"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Pravaani Agents",
+    "focus": "A platform for building voice agents in Indian languages.",
+    "source": "https://pravaani.ai/agents",
+    "billing": {
+      "note": "Speech-to-speech agents using models such as OpenAI Realtime or Gemini Live consume 15 credits/minute. Use the agent rate when estimating call costs.",
+      "url": "https://pravaani.ai/pricing.html"
+    },
+    "chooseWhen": "build your own Indian-language voice agents"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Vawk CRM",
+    "focus": "A calling agent inside a CRM for teams working from customer records.",
+    "source": "https://vawk.in/product/voice-agent",
+    "billing": {
+      "note": "Call notes consume one AI credit per minute of call. Include that credit usage if the team needs notes on every conversation.",
+      "url": "https://docs.vawk.in/vawk-crm-user-guide.pdf#page=146"
+    },
+    "chooseWhen": "work calls and customer records inside the same CRM"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Clio",
+    "focus": "Multilingual AI calling software marketed in India.",
+    "source": "https://clio.praxistence.com/",
+    "billing": {
+      "note": "The organisation plan grants credits each billing cycle. Published plan prices exclude GST.",
+      "url": "https://clio.praxistence.com/pricing/"
+    },
+    "chooseWhen": "run multilingual campaigns using an organisation-wide credit plan"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Bananaflow",
+    "focus": "A platform for Indian BPOs, with call workflows for education and automotive teams.",
+    "source": "https://bananaflow.ai/industries/education/",
+    "billing": {
+      "note": "The carrier bills separately and 18% GST applies to the published AI rates. Paid prepaid credits expire after 180 days. On pay-as-you-go, three minutes cost ₹12 before GST and carrier charges.",
+      "url": "https://bananaflow.ai/pricing/"
+    },
+    "chooseWhen": "build calling workflows for a BPO serving education or automotive clients",
+    "priceExample": {
+      "total": "₹4,720 including GST, plus carrier charges",
+      "basis": "Pay-as-you-go usage is ₹4/min plus 18% GST. Your carrier invoices separately.",
+      "upper": "Enterprise starts at ₹1,49,999/month before GST and carrier charges.",
+      "url": "https://bananaflow.ai/pricing/"
+    },
+    "minuteRate": {
+      "rate": "₹4/min",
+      "detail": "Pay as you go, before 18% GST and your carrier’s bill.",
+      "url": "https://bananaflow.ai/pricing/"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "RabbitCalls",
+    "focus": "An India-focused AI calling platform for business campaigns.",
+    "source": "https://www.rabbitcalls.com/",
+    "billing": {
+      "note": "The quarterly plan is billed upfront plus GST. AI usage and number rental draw from the wallet, alongside other enabled services.",
+      "url": "https://www.rabbitcalls.com/pricing"
+    },
+    "chooseWhen": "run calling campaigns from a prepaid business wallet"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Pineyard.ai",
+    "focus": "Multilingual agents for business calls across India.",
+    "source": "https://pineyard.ai/",
+    "billing": {
+      "note": "Usage above plan limits is billed on the next invoice. Its refund policy says those overages are non-refundable.",
+      "url": "https://www.pineyard.ai/refunds"
+    },
+    "chooseWhen": "handle multilingual business calls across India"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Call Setu",
+    "focus": "A business calling platform for running AI-assisted phone conversations.",
+    "source": "https://callsetu.in/",
+    "billing": {
+      "note": "Minutes beyond the plan allowance draw from the prepaid wallet. Virtual number rental is listed separately per number per month.",
+      "url": "https://callsetu.in/pricing"
+    },
+    "chooseWhen": "run AI-assisted phone conversations on a virtual business number"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Vistara AI",
+    "focus": "A platform for building voice agents and running calling campaigns in India.",
+    "source": "https://www.vistaraai.in/",
+    "billing": {
+      "note": "Pay-as-you-go requires a minimum wallet recharge of ₹2,000. Set that aside before forecasting the cost of a small pilot.",
+      "url": "https://www.vistaraai.in/pricing"
+    },
+    "chooseWhen": "build agents and launch your own calling campaigns"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Closerr",
+    "focus": "Enterprise voice calling for Indian and international teams.",
+    "source": "https://closerr.app/",
+    "chooseWhen": "coordinate enterprise voice calling across India and other markets"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "OyeHello",
+    "focus": "A metered AI telecaller for Indian businesses.",
+    "source": "https://oyehello.ai/",
+    "billing": {
+      "note": "Answered calls are billed per started minute. At its standard ₹6 rate, a 61-second conversation costs ₹12.",
+      "url": "https://oyehello.ai/docs/guide/billing/"
+    },
+    "chooseWhen": "run a telecalling campaign billed by connected minutes",
+    "priceExample": {
+      "total": "₹6,000 usage subtotal",
+      "basis": "1,000 one-minute answered calls at ₹6. Confirm number rental and tax for the final invoice.",
+      "url": "https://oyehello.ai/docs/guide/billing/"
+    },
+    "minuteRate": {
+      "rate": "₹6/min",
+      "detail": "Per started minute on answered calls. Number rental and taxes are separate.",
+      "url": "https://oyehello.ai/docs/guide/billing/"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "OnDial",
+    "focus": "A multilingual calling agent with an India-specific offering.",
+    "source": "https://www.ondial.ai/ai-voice-agent-india",
+    "chooseWhen": "reach Indian customers with a multilingual calling agent"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Zoxa Voice",
+    "focus": "A voice platform with telecalling plans for campaign teams.",
+    "source": "https://www.zoxa.ai/pricing/",
+    "billing": {
+      "note": "On pay-as-you-go, a Zoxa number carries ₹500 monthly rental. Transfers and knowledge-base access are included.",
+      "url": "https://www.zoxa.ai/pricing/pay-as-you-go/"
+    },
+    "chooseWhen": "manage minute allowances for a telecalling campaign team"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "PIOPIY AI",
+    "focus": "Programmable voice agents with phone-number inventory and carrier pricing.",
+    "source": "https://www.piopiy.ai/pricing_details",
+    "billing": {
+      "note": "Inbound calls still have a carrier cost. The India local DID example lists ₹450/month rental plus ₹0.39 per inbound minute. Number mapping itself has no extra monthly fee.",
+      "url": "https://www.piopiy.ai/pricing_details"
+    },
+    "chooseWhen": "program calling agents and select Indian numbers by type"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "VAAMI",
+    "focus": "An India-specific voice-agent offering for Hindi and other languages.",
+    "source": "https://vaami.ai/india",
+    "billing": {
+      "note": "With your own carrier, expect a separate carrier invoice alongside VAAMI’s AI usage. Check which telephony option your quote assumes.",
+      "url": "https://vaami.ai/pricing"
+    },
+    "chooseWhen": "connect an Indian-language agent to your own telephone carrier"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Synergon AI",
+    "focus": "Hindi and regional-language voice agents for business calls.",
+    "source": "https://www.synergon.ai/ai-voice-agent",
+    "billing": {
+      "note": "The Managed plan lists a monthly subscription plus a connected-minute rate for voice. GST is extra.",
+      "url": "https://www.synergon.ai/pricing"
+    },
+    "chooseWhen": "handle Hindi and regional-language calls alongside WhatsApp enquiries"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Edesy",
+    "focus": "Inbound and outbound agents with e-commerce workflows for returns and order confirmation.",
+    "source": "https://www.edesy.in/ai-calling",
+    "billing": {
+      "note": "For custom builds on the Voice API, carrier minutes use a 60-second pulse and Conversation Relay is priced separately. The API rates exclude 18% GST.",
+      "url": "https://www.edesy.in/docs/voice-api/getting-started/pricing-and-limits"
+    },
+    "chooseWhen": "automate return enquiries and order confirmations by phone"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "MsgClub AI Voice",
+    "focus": "AI calling software alongside business messaging in India.",
+    "source": "https://www.msgclub.net/aivoice/",
+    "billing": {
+      "note": "The quoted rate includes the agent, calls and phone numbers. GST is the published addition to the minute price.",
+      "url": "https://www.msgclub.net/aivoice/pricing/"
+    },
+    "chooseWhen": "combine AI calling with business messaging",
+    "minuteRate": {
+      "rate": "Volume-based quote",
+      "detail": "The quoted minute rate includes the agent, telephony and numbers. GST is extra.",
+      "url": "https://www.msgclub.net/aivoice/pricing/"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "VoiceCallingAI",
+    "focus": "Voice agents marketed to Indian businesses for customer calls.",
+    "source": "https://voicecallingai.com/",
+    "billing": {
+      "note": "Published prices exclude 18% GST. A ₹1,000 taxable charge therefore comes to ₹1,180.",
+      "url": "https://voicecallingai.com/pricing/"
+    },
+    "chooseWhen": "run inbound and outbound customer calls from a shared business platform"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Paisan",
+    "focus": "A voice calling platform designed for the Indian market.",
+    "source": "https://paisan.in/",
+    "billing": {
+      "note": "Usage over the allowance costs ₹10 per credit. The number of credits used depends on the model. Prices exclude 18% GST.",
+      "url": "https://paisan.in/pricing/"
+    },
+    "chooseWhen": "choose a voice model and bring your own carrier for Indian calls"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Phonely.in",
+    "focus": "Enterprise voice calling for teams evaluating automated conversations.",
+    "source": "https://phonely.in/",
+    "chooseWhen": "automate phone conversations for an enterprise team"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Troika Tech",
+    "focus": "Hindi voice agents for Indian calling campaigns.",
+    "source": "https://faq.troikatech.in/ai-agents",
+    "billing": {
+      "note": "Prepaid calling is metered by the second. Published pricing excludes 18% GST.",
+      "url": "https://faq.troikatech.in/ai-agents/best-ai-calling-pricing-in-india"
+    },
+    "chooseWhen": "run prepaid Hindi calling campaigns"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Highvance",
+    "focus": "Business voice agents with education and retail deployments as target use cases.",
+    "source": "https://highvance.in/services/voice-ai",
+    "chooseWhen": "configure calling workflows for retail or education teams"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Sarvam Voice Agents",
+    "focus": "A developer platform combining Indian-language speech models and calling.",
+    "source": "https://www.sarvam.ai/",
+    "billing": {
+      "note": "The agent rate excludes GST, telephony and number rental. Sarvam’s own example bills a 45-second conversation as one agent minute plus two carrier pulses.",
+      "url": "https://docs.sarvam.ai/voice-agents/pricing"
+    },
+    "chooseWhen": "build a calling application with Indian-language speech models",
+    "priceExample": {
+      "total": "₹3,959 before GST",
+      "basis": "For 1,000 one-minute calls on Sarvam telephony: ₹3,500 agent usage, ₹400 carrier pulses and ₹59 for one number over 30 days.",
+      "url": "https://docs.sarvam.ai/voice-agents/pricing"
+    },
+    "minuteRate": {
+      "rate": "₹3.50/min agent charge",
+      "detail": "For 1,000 one-minute calls, the agent, Sarvam carrier and one number average ₹3.96/min before GST.",
+      "url": "https://docs.sarvam.ai/voice-agents/pricing"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "SquadStack",
+    "focus": "Managed voice agents for sales, collections and customer support in India.",
+    "source": "https://www.squadstack.ai/",
+    "chooseWhen": "outsource voice campaigns for sales, support or collections"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Ringg AI",
+    "focus": "A voice-agent builder with Indian phone-number options.",
+    "source": "https://voice.miraiminds.co/guides/best-voice-ai-agents-india",
+    "billing": {
+      "note": "India pay-as-you-go includes telephony at ₹6 per connected minute. A phone number adds ₹499 a month. Optional advanced analytics adds ₹2 per call.",
+      "url": "https://www.ringg.ai/pricing"
+    },
+    "chooseWhen": "build your own agent with an Indian number and optional call analytics",
+    "priceExample": {
+      "total": "₹6,499 before applicable tax",
+      "basis": "1,000 connected minutes at ₹6 plus one ₹499 number. Advanced analytics is optional and billed per call.",
+      "url": "https://www.ringg.ai/pricing"
+    },
+    "minuteRate": {
+      "rate": "₹6/min",
+      "detail": "Connected time, including telephony. With one number at 1,000 minutes the example averages ₹6.50/min before applicable tax.",
+      "url": "https://www.ringg.ai/pricing"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Tellco AI",
+    "focus": "Voice infrastructure offering Indian numbers for business agents.",
+    "source": "https://voice.miraiminds.co/guides/best-voice-ai-agents-india",
+    "chooseWhen": "provision Indian numbers for agents your team builds"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Plivo AI Agents",
+    "focus": "A programmable agent and carrier platform with Indian number rental.",
+    "source": "https://voice.miraiminds.co/guides/best-voice-ai-agents-india",
+    "billing": {
+      "note": "On the India Voice API rate card, domestic number rental is ₹200/month. Recording is free and free recording storage lasts 90 days. These are carrier-side terms for budgeting the phone connection.",
+      "url": "https://www.plivo.com/voice/pricing/in/"
+    },
+    "chooseWhen": "program an agent and rent its Indian number from the same provider"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Skit.ai",
+    "focus": "Enterprise voice automation focused on servicing and debt collection.",
+    "source": "https://www.voiceindia.ai/compare/voice-ai-agents-india",
+    "chooseWhen": "automate servicing and debt collection across an enterprise"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Yellow.ai",
+    "focus": "Enterprise service automation spanning voice and digital customer channels.",
+    "source": "https://www.kallix.in/ai-voice-agent-companies-india",
+    "chooseWhen": "coordinate enterprise support across voice and digital channels"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Haptik",
+    "focus": "Customer-service agents spanning voice, chat and WhatsApp.",
+    "source": "https://www.kallix.in/ai-voice-agent-companies-india",
+    "chooseWhen": "manage customer service across voice, chat and WhatsApp"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Verloop.io",
+    "focus": "Managed customer-support automation for businesses combining phone and chat.",
+    "source": "https://www.kallix.in/ai-voice-agent-companies-india",
+    "chooseWhen": "outsource customer support automation across phone and chat"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Tenori Labs ARCA",
+    "focus": "An enterprise voice platform designed for Indian-language deployments.",
+    "source": "https://www.tenorilabs.ai/blog/best-voice-ai-platforms-india-2026",
+    "chooseWhen": "deploy an Indian-language voice platform across an enterprise"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "UnleashX",
+    "focus": "Inbound and outbound voice employees for qualification and CRM follow-up.",
+    "source": "https://uniocommunity.com/blogs/who-s-actually-building-india-s-voice-ai-stack-in-2026",
+    "chooseWhen": "qualify leads by phone and pass follow-up to a CRM"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Zingaro AI",
+    "focus": "Business voice calling and WhatsApp workflows from a Bengaluru provider.",
+    "source": "https://uniocommunity.com/blogs/who-s-actually-building-india-s-voice-ai-stack-in-2026",
+    "chooseWhen": "combine business calling with WhatsApp workflows"
+  },
+  {
+    "group": "Mobile call assistants",
+    "name": "Equal AI",
+    "focus": "A mobile call assistant that screens callers and helps you decide which calls need attention.",
+    "source": "https://play.google.com/store/apps/details?id=in.equal.ai.assistant&gl=IN",
+    "chooseWhen": "screen personal calls and decide which ones deserve your attention",
+    "priceExample": {
+      "upper": "Gold is listed at ₹149 and ₹249 on iPhone. The billing period and included minutes are not stated.",
+      "url": "https://apps.apple.com/in/app/equal-ai-call-assistant/id6757906431"
+    },
+    "minuteRate": {
+      "rate": "Not published",
+      "detail": "Gold is sold as an in-app purchase on iPhone. Android pricing is not listed.",
+      "url": "https://apps.apple.com/in/app/equal-ai-call-assistant/id6757906431"
+    }
+  },
+  {
+    "group": "Mobile call assistants",
+    "name": "hiRobin",
+    "focus": "A personal call assistant for screening incoming calls on Android and iPhone.",
+    "source": "https://www.hirobin.ai/blog/equal-ai-vs-hirobin-call-assistant",
+    "billing": {
+      "note": "Cancellation takes effect at the end of the current billing period. Check the renewal date when deciding whether to keep a membership.",
+      "url": "https://www.hirobin.ai/terms-of-use"
+    },
+    "chooseWhen": "screen personal calls on an iPhone or Android phone"
+  },
+  {
+    "group": "Mobile call assistants",
+    "name": "Twyn AI",
+    "focus": "An Android assistant for personal calls in English, Hindi and Hinglish.",
+    "source": "https://twynai.pro/blog/best-ai-call-assistant-apps-india/",
+    "billing": {
+      "note": "Twyn’s terms say the mobile carrier may bill for forwarded calls. Check the forwarding rate on the SIM that sends calls to Twyn.",
+      "url": "https://twynai.pro/terms/"
+    },
+    "chooseWhen": "handle personal calls in English, Hindi and Hinglish on Android",
+    "callLanguages": "English, Hindi and Hinglish."
+  },
+  {
+    "group": "Mobile call assistants",
+    "name": "Truecaller Assistant",
+    "focus": "An incoming-call assistant that asks why someone is calling before you decide whether to answer.",
+    "source": "https://support.truecaller.com/support/solutions/articles/81000407438-what-is-truecaller-assistant-",
+    "chooseWhen": "hear why someone is calling before deciding whether to answer"
+  },
+  {
+    "group": "Mobile call assistants",
+    "name": "Kuku AIVA",
+    "focus": "A mobile call assistant that uses carrier forwarding when the owner misses a call.",
+    "source": "https://kukuaiva.app/blogs/ai-call-assistants-compared/",
+    "billing": {
+      "note": "The plan price is collected when the three-day trial ends. Check the renewal amount when authorising the trial.",
+      "url": "https://kukuaiva.app/"
+    },
+    "chooseWhen": "forward missed personal calls and receive a summary"
+  },
+  {
+    "group": "Mobile call assistants",
+    "name": "SideKick AI",
+    "focus": "An Android receptionist designed to answer on supported handsets without forwarding.",
+    "source": "https://sidekick.atomostechnologies.com/",
+    "billing": {
+      "note": "The yearly or lifetime licence covers one user. Check the licence count before budgeting for a team.",
+      "url": "https://sidekick.atomostechnologies.com/pricing.html"
+    },
+    "chooseWhen": "answer directly on a supported Android handset without forwarding calls"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Vistrow Voice",
+    "focus": "A multilingual agent that can switch languages during a call and bring a colleague into the conversation.",
+    "source": "https://www.vistrowvoice.com/",
+    "billing": {
+      "note": "Extra standard minutes cost ₹6 on Launch, ₹5.40 on Grow and ₹4.80 on Pro, before GST. These rates apply to its Bharat voice tier.",
+      "url": "https://www.vistrowvoice.com/help/billing/how-credits-work"
+    },
+    "chooseWhen": "switch languages during a call and bring a colleague into the conversation",
+    "minuteRate": {
+      "rate": "₹4.80–₹6/min overage",
+      "detail": "Extra standard minutes vary by plan and exclude GST.",
+      "url": "https://www.vistrowvoice.com/help/billing/how-credits-work"
+    }
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Bolcho",
+    "focus": "An India-first platform for building phone and website agents.",
+    "source": "https://bolchoai.in/",
+    "billing": {
+      "note": "On the AI Caller app, a dedicated number is a separate monthly auto-renewing add-on alongside the paid subscription.",
+      "url": "https://app.bolchoai.in/aicaller/terms"
+    },
+    "chooseWhen": "build both telephone and website agents"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Dialflo.ai",
+    "focus": "Outcome-based calling for lead qualification and service bookings.",
+    "source": "https://www.dialflo.ai/",
+    "chooseWhen": "pay for outcomes such as qualified leads or service bookings"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "CoRover",
+    "focus": "A conversational platform offering voice agents alongside chat and video assistants.",
+    "source": "https://voiceagents.fyi/in",
+    "chooseWhen": "offer voice, chat and video assistants together"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Ozonetel CloudAgent",
+    "focus": "Contact-centre operations and voice AI for service teams in India. Its CloudAgent connector links telephony to Zoho.",
+    "source": "https://www.fristinetech.com/zoho-crm/integration/ivr-telephony/",
+    "chooseWhen": "run a contact centre and connect its telephony to Zoho"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Exotel",
+    "focus": "Indian business telephony and voice agents. Zoho lists Exotel in its telephony marketplace for teams managing calls inside Zoho.",
+    "source": "https://help.zoho.com/portal/en/kb/fsm/channels/telephony/articles/telephony-marketplace",
+    "billing": {
+      "note": "The business-phone pack separates ₹4,999 of rental from ₹5,000 of usable credits. Voice streaming for a custom agent requires a separate pricing enquiry.",
+      "url": "https://exotel.com/pricing/business-phone-system/"
+    },
+    "chooseWhen": "connect an Indian business phone system to Zoho for team calling"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Rezo.ai",
+    "focus": "Enterprise voice automation for customer contact operations.",
+    "source": "https://voiceagents.fyi/in",
+    "chooseWhen": "automate customer contact across an enterprise"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Crave AI",
+    "focus": "A Bengaluru sales agent that qualifies leads by phone and follows up across WhatsApp and web chat.",
+    "source": "https://labspie.com/top/voice-ai-startups-in-india",
+    "chooseWhen": "qualify leads by phone and follow up over WhatsApp or web chat"
+  },
+  {
+    "group": "Zoho phone systems",
+    "name": "Zoho Voice",
+    "focus": "A business phone system that brings agents, numbers and call records into Zoho CRM and Desk.",
+    "source": "https://www.zoho.com/voice/native-integrations.html",
+    "billing": {
+      "note": "Allow for number rental and calls alongside the plan. Zoho also lists recording and storage charges and deducts feature add-ons from the credit balance.",
+      "url": "https://www.zoho.com/en-in/voice/pricing.html"
+    },
+    "chooseWhen": "give staff phone numbers and call records inside Zoho CRM or Desk"
+  },
+  {
+    "group": "Zoho phone systems",
+    "name": "Knowlarity",
+    "focus": "SuperReceptionist integrates team telephony with Zoho CRM for click-to-call and call logging.",
+    "source": "https://www.fristinetech.com/zoho-crm/integration/ivr-telephony/",
+    "billing": {
+      "note": "The Basic toll-free offer includes 500 incoming minutes per month. Additional incoming minutes are ₹1.05 each, making 100 extra minutes ₹105.",
+      "url": "https://www.knowlarity.com/pricing/voice"
+    },
+    "chooseWhen": "let staff dial from Zoho CRM and log calls there"
+  },
+  {
+    "group": "Zoho phone systems",
+    "name": "MyOperator",
+    "focus": "Business calling and IVR with Zoho CRM connectivity on selected plans.",
+    "source": "https://talk.groweasy.ai/feed/best-crm-integrated-voip-phone-systems",
+    "chooseWhen": "route team calls through IVR and connect a supported plan to Zoho CRM"
+  },
+  {
+    "group": "Zoho phone systems",
+    "name": "Tata Tele Smartflo",
+    "focus": "Licensed business telephony with a Zoho connector for team calling.",
+    "source": "https://talk.groweasy.ai/feed/best-crm-integrated-voip-phone-systems",
+    "billing": {
+      "note": "Lite’s ₹950 per licence per month carries a three-month minimum of ₹2,850 per licence. Tata also lists a ₹5,000 one-time charge and a pooled fair-use allowance of 5,000 minutes per user per month.",
+      "url": "https://www.tatatelebusiness.com/business-communications/smartflo-ccaas/"
+    },
+    "chooseWhen": "give a team licensed phone lines and connect them to Zoho"
+  },
+  {
+    "group": "Zoho phone systems",
+    "name": "Acefone",
+    "focus": "A business phone system with Zoho integration and seat-based plans in India.",
+    "source": "https://talk.groweasy.ai/feed/best-crm-integrated-voip-phone-systems",
+    "chooseWhen": "buy business phone seats for a team using Zoho"
+  },
+  {
+    "group": "Zoho phone systems",
+    "name": "CallHippo",
+    "focus": "A team phone system that lists Zoho among its CRM connectors.",
+    "source": "https://talk.groweasy.ai/feed/best-crm-integrated-voip-phone-systems",
+    "chooseWhen": "give a sales team a phone system with a Zoho CRM connector"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Gupshup",
+    "focus": "Enterprise conversational agents for businesses managing customer interactions across channels, including voice.",
+    "source": "https://aipost.in/companies/segment/voice-ai/",
+    "chooseWhen": "manage enterprise customer conversations across voice and messaging"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Jhimmy",
+    "focus": "Retail voice agents for merchants handling order confirmations and delivery follow-up.",
+    "source": "https://www.jhimmy.com/",
+    "chooseWhen": "confirm retail orders and follow up on deliveries"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Rootle AI",
+    "focus": "Rootle describes Indian deployments where its receptionist qualifies leads, books appointments and logs complaints in the business CRM.",
+    "source": "https://rootle.ai/voice-ai-receptionist/",
+    "trial": "Call about an existing complaint, then call as a new lead. Check which CRM record receives each enquiry.",
+    "billing": {
+      "note": "Rootle’s refund terms make setup, onboarding and usage credits non-cancellable once work starts. Unused minutes and early termination do not qualify for a refund.",
+      "url": "https://rootle.ai/cancellation-refund-policy/"
+    },
+    "chooseWhen": "qualify leads, book appointments and log complaints in your CRM"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Omixo AI",
+    "focus": "Omixo offers Indian businesses a phone and WhatsApp front desk that answers routine questions and reschedules appointments.",
+    "source": "https://omixo.ai/services/ai-receptionist/india",
+    "trial": "Move an appointment by phone and check whether the calendar and WhatsApp confirmation show the same new time.",
+    "billing": {
+      "note": "Voice is metered by the minute, WhatsApp and website chat by the reply, and virtual numbers by the month. Include each channel you intend to enable.",
+      "url": "https://omixo.ai/faq"
+    },
+    "chooseWhen": "reschedule appointments across phone and WhatsApp"
+  },
+  {
+    "group": "Business receptionists",
+    "name": "Velozity Global",
+    "focus": "Velozity offers a managed receptionist for FAQs, bookings and urgent-call routing.",
+    "source": "https://www.velozityglobal.com/products/ai-receptionist/",
+    "trial": "Call after hours with an urgent request and see who receives the handoff when the first contact is unavailable.",
+    "chooseWhen": "use a managed front desk for bookings and urgent-call routing"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Nurix AI",
+    "focus": "Nurix documents an Indian real-estate deployment for Xanadu Realty covering inbound enquiries and outbound follow-up with dormant leads.",
+    "source": "https://www.nurix.ai/success-stories/how-xanadu-scaled-lead-conversion-with-genai-voice-agents",
+    "trial": "Give a returning property buyer a different budget and check whether the sales team receives the revised brief.",
+    "chooseWhen": "run inbound and outbound follow-up with real-estate leads"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Dograh AI",
+    "focus": "Dograh documents how to connect an Indian Vobiz number to an inbound workflow after carrier verification.",
+    "source": "https://www.dograh.com/hub/blogs/vobiz-ai-voice-agents",
+    "trial": "Connect a test number and compare the work involved in routing an unanswered enquiry to the owner.",
+    "billing": {
+      "note": "For a Vobiz-connected Indian number, include the carrier’s number rental and activation charge. The activation fee equals one month of rental on newly activated numbers.",
+      "url": "https://www.vobiz.ai/pricing/"
+    },
+    "chooseWhen": "connect an Indian Vobiz number to an inbound workflow you configure"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "LiveKit Agents",
+    "focus": "Exotel documents an Indian carrier connection that brings phone calls into a LiveKit room where a developer can run a voice agent.",
+    "source": "https://github.com/exotel/AgentStream-VoiceAIEcosystem/blob/main/docs/support/exotel-livekit-sip-trunk.md",
+    "trial": "Trace one incoming call from the Exotel number to the agent and check how your team would diagnose a failed handoff.",
+    "billing": {
+      "note": "The Cloud pricing page separates agent session usage and model inference. Its inbound phone-minute allowance specifies US local numbers. Budget separately for the Indian carrier connection.",
+      "url": "https://livekit.com/pricing"
+    },
+    "chooseWhen": "bring Indian carrier calls into a LiveKit room for an agent your developers build"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Vapi",
+    "focus": "Vobiz lists Vapi as a compatible agent platform for its Indian phone infrastructure. Teams supply the agent workflow and carrier connection.",
+    "source": "https://www.vobiz.ai/in/",
+    "trial": "Connect the carrier, configure an agent and test a business-hours enquiry. Include engineering time when comparing setup costs.",
+    "billing": {
+      "note": "If you connect an Indian number through Vobiz, Vobiz charges a one-time activation fee equal to one month’s rental. Budget for the carrier separately from the agent.",
+      "url": "https://www.vobiz.ai/pricing/"
+    },
+    "chooseWhen": "build the agent workflow yourself and connect an Indian carrier through Vobiz"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "Retell AI",
+    "focus": "Indian carrier Vobiz lists Retell AI among the platforms compatible with its programmable calling infrastructure.",
+    "source": "https://www.vobiz.ai/in/",
+    "trial": "Route an Indian number to the agent and have a caller interrupt it to request a person. Check the transfer and call record.",
+    "billing": {
+      "note": "Silence and hold time count while the agent remains connected. After transfer the AI fee stops. Estimate usage from total connected duration, including pauses.",
+      "url": "https://www.retellai.com/pricing"
+    },
+    "chooseWhen": "configure a programmable voice agent using a Vobiz carrier connection"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "ElevenLabs Agents",
+    "focus": "ElevenLabs documents how to attach Vobiz numbers to conversational agents for inbound and outbound calls.",
+    "source": "https://elevenlabs.io/docs/eleven-agents/phone-numbers/telephony/vobiz",
+    "trial": "Assign a Vobiz number to a test agent. Ask a question in the language your customers use and check pronunciation of a local address.",
+    "billing": {
+      "note": "Budget for the language model and telephone carrier on top of the agent charge. Both vary with usage.",
+      "url": "https://elevenlabs.io/pricing/agents"
+    },
+    "chooseWhen": "attach a Vobiz number to an agent for inbound and outbound conversations"
+  },
+  {
+    "group": "Voice-agent platforms",
+    "name": "JustCall",
+    "focus": "JustCall offers inbound-only Indian numbers and documents a voice agent for qualification, scheduling and routing. Confirm agent assignment for the number you purchase.",
+    "source": "https://help.justcall.io/en/articles/13769931-purchase-an-india-phone-number-on-justcall",
+    "trial": "Ask for an Indian number with the agent attached, then test an inbound booking and a transfer to a teammate.",
+    "billing": {
+      "note": "Bundled minutes and SMS segments reset monthly. Extra usage draws down credits once the monthly allowance is exhausted.",
+      "url": "https://help.justcall.io/en/articles/8492570-faqs-billing-pricing"
+    },
+    "chooseWhen": "qualify leads, schedule appointments and route calls in a team phone system"
+  }
+]

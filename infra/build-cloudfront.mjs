@@ -3,6 +3,7 @@ import {mkdirSync, readFileSync, writeFileSync, copyFileSync} from 'node:fs';
 import {dirname, join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
+import comparisons from '../comparisons/index.js';
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const tracked = execFileSync('git', ['ls-files', '-z'], {cwd: root, encoding: 'utf8'}).split('\0');
 export const files = tracked.filter(p => /^(?:index\.html|robots\.txt|sitemap\.xml|googlef05130026d779268\.html|phone-munshi\/(?:index\.html|data-deletion\/index\.html)|assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo\.svg|google-play-badge\.svg|app-icon\.png|business-assistant\.webp)))$/.test(p));
@@ -10,7 +11,7 @@ const redirects = JSON.parse(readFileSync(join(root, 'serve.json'))).redirects;
 
 export function edgeCode(phone) {
   const pages = Object.fromEntries(files.filter(p => p.endsWith('.html')).map(p => [p.endsWith('/index.html') ? '/' + p.slice(0, -11) : '/' + p.slice(0, -5), '/' + p]));
-  return `var phone = ${phone};
+  const code = `var phone = ${phone};
 var pages = ${JSON.stringify(pages)};
 var files = ${JSON.stringify(Object.fromEntries(files.map(p => ['/' + p, true])))};
 var redirects = ${JSON.stringify(Object.fromEntries(redirects.map(r => [r.source, r.destination])))};
@@ -35,6 +36,14 @@ function handler(event) {
     return redirect('/static/legal/' + names[legal[1]], 302);
   }
   if (/^\\/static\\/legal\\/(?:(?:index|privacy|terms|refund|faq)\\.html|legal\\.css|metadata\\.json)$/.test(uri)) return r;
+  if (phone && (uri === '/compare' || uri.indexOf('/compare/') === 0)) {
+    var clean = uri.replace(/\\/$/, '') + '/';
+    var slug = clean.split('/')[2];
+    if (clean === '/compare/' || (clean === '/compare/' + slug + '/' && ${JSON.stringify(comparisons.urls.slice(1).map(p=>p.split('/')[2]).join('|'))}.split('|').indexOf(slug) >= 0)) {
+      if (clean !== uri) return redirect(clean,301);
+      r.uri = clean + 'index.html'; return r;
+    }
+  }
   if (redirects[uri]) return redirect(redirects[uri], 301);
   if (uri === '/') {r.uri = '/index.html'; return r;}
   var key = uri.replace(/\\/$/, '');
@@ -49,6 +58,10 @@ function handler(event) {
   return {statusCode:404, headers:{'content-type':{value:'text/plain; charset=utf-8'}}, body:'Page not found.'};
 }
 `;
+  // ponytail: the comparison slugs are inlined above, and CloudFront Functions cap code at
+  // 10 KB. Fail the build here rather than the deploy; past this, move slugs to a KeyValueStore.
+  if (Buffer.byteLength(code) > 10240) throw Error('CloudFront function is ' + Buffer.byteLength(code) + ' bytes; the limit is 10240');
+  return code;
 }
 
 const ref = name => ({Ref:name});
@@ -95,8 +108,14 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   }
   copyFileSync(join(root,'phone-munshi/index.html'),join(root,'.aws-build-current/phone/index.html'));
   writeFileSync(join(root,'.aws-build-current/phone/robots.txt'),'User-agent: *\nAllow: /\nSitemap: https://phonemunshi.com/sitemap.xml\n');
+  for (const path of comparisons.urls) {
+    const dir = join(root,'.aws-build-current/phone',path);
+    mkdirSync(dir,{recursive:true});
+    writeFileSync(join(dir,'index.html'),comparisons.render(path));
+  }
   const phoneSitemapPaths = [
     '/',
+    ...comparisons.urls,
     '/static/legal/privacy.html',
     '/static/legal/terms.html',
     '/static/legal/refund.html',
