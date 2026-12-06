@@ -20,14 +20,19 @@ test('domains publish only the introduction, Phone Munshi plans and related link
   try {
     const phone = await get('phonemunshi.com');
     assert.equal(phone.status, 200);
-    assert.match(phone.body, /Your calls, handled/);
-    assert.match(phone.body, /₹699<span>\/month/);
-    assert.match(phone.body, /₹3.50<span>\/minute/);
-    assert.doesNotMatch(phone.body, /₹1,499|90 (AI )?calling minutes|₹350|₹1,299|₹1,599|₹1,799/);
+    assert.match(phone.body, /You do it all./);
+    assert.match(phone.body, /Zoho/);
+    assert.match(phone.body, /₹1,119<span>\/month/);
+    assert.match(phone.body, /₹2,099<span>\/month/);
+    assert.match(phone.body, /₹4,199<span>\/month/);
+    assert.match(phone.body, /₹419<span>\/month each/);
+    assert.match(phone.body, /₹350<span>\/100 minutes/);
+    assert.doesNotMatch(phone.body, /₹1,299|₹1,499|₹1,599|₹1,799/);
     const pricing = phone.body.split('<section id="pricing"')[1].split('</section>')[0];
     assert.match(pricing, /Includes GST/);
     assert.match(pricing, /only in the app/);
-    assert.match(pricing, /₹419<span>\/agent per month/);
+    assert.match(pricing, /120 AI calling minutes/);
+    assert.match(pricing, /30-second blocks/);
     assert.doesNotMatch(pricing, /<button|<form|href=|checkout|buy now/i);
     assert.doesNotMatch(phone.body, /whatsapp/i);
     for (const asset of ['logo.svg', 'app-icon.png', 'business-assistant.webp']) {

@@ -62,7 +62,7 @@ const server = http.createServer(async (request, response) => {
     return response.end();
   }
   // Publish only the introduction and Phone Munshi content, including its policy links.
-  const publicPath = /^(?:\/|\/index.html|\/robots.txt|\/sitemap.xml|\/googlef05130026d779268.html|\/phone-munshi(?:\/|\/index.html)?|\/phone-munshi\/data-deletion(?:\/|\/index.html)?|\/assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo\.svg|app-icon\.png|business-assistant\.webp)))$/;
+  const publicPath = /^(?:\/|\/index.html|\/robots.txt|\/sitemap.xml|\/googlef05130026d779268.html|\/phone-munshi(?:\/|\/index.html)?|\/phone-munshi\/data-deletion(?:\/|\/index.html)?|\/assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo\.svg|google-play-badge\.svg|app-icon\.png|business-assistant\.webp)))$/;
   if (!publicPath.test(path)) {
     const retired = /^\/(?:arzi|csc-pro|helpora|stocksaathi|products|thank-you)(?:\/|$)/i.test(path)
       || /\.pdf$/i.test(path) || path === '/invoice-sample.html';

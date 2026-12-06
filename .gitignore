@@ -5,3 +5,9 @@
 # Everything committed here is served publicly at sonkawadelabs.in.
 invoice-template.html
 invoices/
+
+# Generated AWS deployment files and DNS backups.
+.aws-build/
+.aws-migration/
+
+.aws-build-current/

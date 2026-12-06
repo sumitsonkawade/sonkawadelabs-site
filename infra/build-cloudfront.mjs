@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const tracked = execFileSync('git', ['ls-files', '-z'], {cwd: root, encoding: 'utf8'}).split('\0');
-export const files = tracked.filter(p => /^(?:index\.html|robots\.txt|sitemap\.xml|googlef05130026d779268\.html|phone-munshi\/(?:index\.html|data-deletion\/index\.html)|assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo\.svg|app-icon\.png|business-assistant\.webp)))$/.test(p));
+export const files = tracked.filter(p => /^(?:index\.html|robots\.txt|sitemap\.xml|googlef05130026d779268\.html|phone-munshi\/(?:index\.html|data-deletion\/index\.html)|assets\/(?:site\.(?:css|js)|phone-munshi\.css|phone-munshi\/(?:logo\.svg|google-play-badge\.svg|app-icon\.png|business-assistant\.webp)))$/.test(p));
 const redirects = JSON.parse(readFileSync(join(root, 'serve.json'))).redirects;
 
 export function edgeCode(phone) {
@@ -95,7 +95,22 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   }
   copyFileSync(join(root,'phone-munshi/index.html'),join(root,'.aws-build-current/phone/index.html'));
   writeFileSync(join(root,'.aws-build-current/phone/robots.txt'),'User-agent: *\nAllow: /\nSitemap: https://phonemunshi.com/sitemap.xml\n');
-  writeFileSync(join(root,'.aws-build-current/phone/sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://phonemunshi.com/</loc></url></urlset>');
+  const phoneSitemapPaths = [
+    '/',
+    '/static/legal/privacy.html',
+    '/static/legal/terms.html',
+    '/static/legal/refund.html',
+    '/static/legal/faq.html',
+    '/static/legal/index.html',
+    '/phone-munshi/data-deletion/',
+  ];
+  writeFileSync(join(root, '.aws-build-current/phone/sitemap.xml'), [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...phoneSitemapPaths.map(path => `  <url><loc>https://phonemunshi.com${path}</loc></url>`),
+    '</urlset>',
+    '',
+  ].join('\n'));
   writeFileSync(join(root,'.aws-build-current/template.json'),JSON.stringify(template,null,2)+'\n');
   console.log('Prepared public assets and CloudFormation template:',Buffer.byteLength(JSON.stringify(template)),'bytes');
 }
