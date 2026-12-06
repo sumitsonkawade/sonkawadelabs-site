@@ -22,6 +22,7 @@ test('domains publish only the introduction, Phone Munshi plans and related link
     assert.equal(phone.status, 200);
     assert.match(phone.body, /You do it all./);
     assert.match(phone.body, /Zoho/);
+    assert.match(phone.body, /<nav aria-label="Main">.*href="\/compare\/"/);
     assert.match(phone.body, /₹1,119<span>\/month/);
     assert.match(phone.body, /₹2,099<span>\/month/);
     assert.doesNotMatch(phone.body, /₹4,199<span>\/month/);
