@@ -104,7 +104,7 @@ function render(path) {
     <thead><tr><th scope="col">Question</th><th scope="col">Phone Munshi</th><th scope="col">${esc(item.name)}</th></tr></thead>
     <tbody>
       ${row('AI calling rate',
-        '<strong>₹3.50/minute<sup><a href="#infrastructure-cost" aria-label="About the Infrastructure Cost">*</a></sup></strong><small>Includes GST. Billed in 30-second blocks, plus ₹699/month Infrastructure Cost.</small>',
+        '<strong>₹3.50/minute<sup><a href="#infrastructure-cost" aria-label="About the Infrastructure Cost">*</a></sup></strong><small>Includes GST, AI, telephony and carrier charges. Billed in 30-second blocks, plus ₹699/month Infrastructure Cost.</small>',
         '<strong>'+esc(rate?.rate || 'Not published')+'</strong><small>'+esc(rate?.detail || 'Ask the provider for its India per-minute rate and any minimum commitment.')+'</small>', 'figure')}
       ${row('Choose it if you want to',
         esc(cap(ownerFit[item.group])) + '.',
@@ -119,7 +119,7 @@ function render(path) {
         'Set a call rule in your own words: <q>'+esc(ruleExamples[item.group])+'</q> You can also pick a rule for an outgoing callback.',
         esc(item.trial || trials[item.name] || groups[item.group]))}
       ${row('Other charges',
-        'Top-ups are ₹350 for 100 minutes. Each extra call at a time costs ₹419/month. Carrier forwarding charges may apply.',
+        'Top-ups are ₹350 for 100 minutes. Each extra call at a time costs ₹419/month. Your own mobile operator’s call-forwarding charges may apply.',
         esc(billing?.note || 'Setup fees, number rental and minimum commitments are not listed on the provider’s site.'))}
       ${price?.upper ? row('Plans', 'Basic includes 120 minutes for ₹1,119/month. Pro includes 400 for ₹2,099/month. Prices include GST.', esc(price.upper)) : ''}
     </tbody></table></section>`;
@@ -144,7 +144,7 @@ function render(path) {
       +'<section><h2>Phone Munshi call rules</h2><p>Decide what Munshi should ask or say when a caller raises a particular topic. Set rules for incoming calls, then pick an outgoing rule when you call someone back.</p><div class="try"><p>Phone Munshi is an Android app for owners who answer their own business calls.</p>'+playBadge+'</div></section>'
     : '<p class="lede">'+esc(item.name)+': '+esc(item.focus.charAt(0).toLowerCase()+item.focus.slice(1))+' Phone Munshi answers your business calls from an Android app. Here is how they compare for an Indian business.</p>'+comparison;
   const footer = '<footer>'
-    + (hub ? '' : '<p id="infrastructure-cost">* Infrastructure Cost is ₹699/month. It covers your Phone Munshi number and one call at a time; each extra line is ₹419/month and shares your plan’s minutes. The ₹3.50 rate and both fees include GST. Subscriptions and minute purchases are coming soon in the Android app.</p>')
+    + (hub ? '' : '<p id="infrastructure-cost">* Infrastructure Cost is ₹699/month. It covers your Phone Munshi number and one call at a time; each extra line is ₹419/month and shares your plan’s minutes. The ₹3.50 rate includes AI, telephony and carrier charges, and the rate and both fees include GST. Subscriptions and minute top-ups are available in the Android app.</p>')
     + '<p>Sonkawade Labs, the maker of Phone Munshi, prepared this comparison from publicly available product information, documentation and pricing reviewed on 6 December 2026. Features, availability and commercial terms may change. Confirm the details for your plan with the provider before purchasing.</p></footer>';
   return '<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | Phone Munshi</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+base+path+'"><link rel="icon" type="image/svg+xml" href="/assets/phone-munshi/logo.svg?v=2"><link rel="apple-touch-icon" href="/assets/phone-munshi/app-icon.png?v=2"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap"><style>'+css+'</style></head><body><main><nav><a href="/">Phone Munshi</a>'+(hub?'':' / <a href="/compare/">All comparisons</a>')+'</nav><h1>'+esc(title)+'</h1>'+article+choose+sources+footer+'</main></body></html>';
 }
